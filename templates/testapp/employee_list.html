@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+ {% extends 'testapp/base.html' %}
+ {% block child_block %}
+  <h1>List of All Employee</h1>
+<ul>
+    {% for employee in employee_list %}
+    <li><a href="/{{employee.id}}">{{employee.ename}}</a></li>
+  {% endfor %}
+</ul>
+ <a class="btn btn-warning" href="/create">Insert Record </a>
+{% endblock %}

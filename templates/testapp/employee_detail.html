@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+ {% block child_block %}
+  <h1>{{employee.name}} Information</h1>
+<ul>
+  <h2><li>Employee Eno {{employee.eno}}</li></h2>
+   <h2><li>Employee EName {{employee.ename}}</li></h2>
+    <h2><li>Employee EMobile {{employee.emobile}}</li></h2>
+     <h2><li>Employee EAddress {{employee.eaddress}}</li></h2>
+      <h2><li>Employee ESalary {{employee.esalary}}</li></h2>
+</ul>
+<a class="btn btn-success"   href="/update/{{employee.id}}">Update Record </a>
+<a  class="btn btn-primary"   href="/">Employee List  </a>
+<a class="btn btn-danger"  href="/delete/{{employee.id}}">Delete</a>
+  
+{% endblock %}

@@ -1,0 +1,13 @@
+ <!DOCTYPE html>
+ {% extends 'testapp/base.html' %}
+ {% block child_block %}
+  <h1> Do You Want to Really delete the Employee:{{employee.name}}?????  </h1>
+  <hr>
+<form method="post" >
+{% csrf_token %}
+ <input class="btn btn-danger" type="submit"  value="Delete Record ">
+ <a class="btn btn-warning"  href="/{{employee.id}}">Cancel</a>
+  </form>
+</div>
+{% endblock %}
+ 
